@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.pyc
+coverage/
