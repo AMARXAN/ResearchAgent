@@ -15,7 +15,13 @@ export async function createClient() {
       getAll() {
         return store.getAll();
       },
-      setAll(items) {
+      setAll(
+        items: Array<{
+          name: string;
+          value: string;
+          options?: Parameters<typeof store.set>[2];
+        }>,
+      ) {
         try {
           items.forEach(({ name, value, options }) => {
             store.set(name, value, options);
